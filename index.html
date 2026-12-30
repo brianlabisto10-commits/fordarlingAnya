@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For Anya ♡</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Georgia,serif;color:#7b2850;background:linear-gradient(135deg,#ffd6e7,#fff0f6);display:flex;justify-content:center;align-items:center;overflow:auto}
+body:before{content:"♡ ✦ ♡ ✧ ♡ ✦ ♡";position:fixed;inset:10px;font-size:35px;color:#ff8fba;letter-spacing:25px;opacity:.45;pointer-events:none}
+.box{width:min(92%,680px);padding:28px;border-radius:25px;background:#fff8fcdd;box-shadow:0 10px 35px #c94d8060;text-align:center}
+h1{font-size:clamp(30px,8vw,55px);margin:10px;color:#d93678}
+h2{color:#c52d6b}.letter{text-align:left;line-height:1.75;font-size:17px;white-space:pre-line}.hidden{display:none}
+input,button{padding:13px 18px;border:0;border-radius:25px;font-size:16px;margin:7px}
+input{border:2px solid #f49abc;text-align:center}button{background:#e94d8a;color:white;cursor:pointer;box-shadow:0 4px 12px #d94b8066}button:hover{background:#c92f6e}
+.heart{position:fixed;bottom:-30px;color:#ed5a98;animation:float 7s linear infinite;pointer-events:none}@keyframes float{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+</style>
+</head>
+<body>
+<div class="box" id="login">
+  <h1>For Anya ♡</h1>
+  <p>A little New Year letter from Briannn</p>
+  <input id="pass" type="password" placeholder="Enter the secret password">
+  <br><button onclick="openLetter()">Open My Letter ♡</button>
+  <p id="error"></p>
+</div>
+
+<div class="box hidden" id="letter">
+  <h1>Happy New Yearrr, Anyaaa! ♡</h1>
+  <button onclick="document.getElementById('music').play()">♫ Play our song</button>
+  <audio id="music" loop src="your-song.mp3"></audio>
+  <div class="letter">
+Hiiiii Anyaa,,,
+
+Happy New Yearrr!! I’m very thankful that you saved my year from certain events. I’m also grateful that you noticed me, my intentions, and my efforts. Ever since you came into my life, you brought me to a better place.
+
+I don’t really have anything else to say other than how much you matter to me and how much I love you. I’m still amazed that our relationship came from a friendship filled with trust, determination, and love.
+
+I wish to grow old with you, make our dreams come true, and turn our fantasies into reality. I’m willing to support you and pursue the dreams and oath you want to take.
+
+Remember, I’m always open to talking with you. You can open up to me about anything that bothers you or anything you like. You don’t have to carry those feelings alone while I’m here.
+
+I really love you so much—more than you could ever imagine. I love you because I can talk to you about anything and everything. I love you because you’re my best friend and my lover, and no one could ever replace you.
+
+I love your texts throughout the day, your willingness to learn new things with me, the way you appreciate what I give, and how you accept me as I am.
+
+There is so much more I want to say about how much I love you and how grateful I am that we spend time together, just the two of usss. <<3
+
+Again, Happy New Yearrr, Anyaaa!
+
+I love youuuuu ♡
+
+                  With all my love,
+                         Briannn
+  </div>
+</div>
+
+<script>
+function openLetter(){
+ if(document.getElementById("pass").value==="anya2027"){
+  document.getElementById("login").classList.add("hidden");
+  document.getElementById("letter").classList.remove("hidden");
+  setInterval(()=>{let h=document.createElement("span");h.className="heart";h.textContent="♡";h.style.left=Math.random()*100+"vw";h.style.fontSize=20+Math.random()*25+"px";document.body.appendChild(h);setTimeout(()=>h.remove(),7000)},500);
+ }else document.getElementById("error").textContent="That password isn't right, Anya ♡";
+}
+</script>
+</body>
+</html>
